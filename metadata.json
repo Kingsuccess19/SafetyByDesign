@@ -1,0 +1,9 @@
+{
+  "name": "Safety by Design AI",
+  "description": "A comprehensive AI showcase built by PLP AI Engineering Students demonstrating safety-centric generative AI features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
